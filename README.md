@@ -1,45 +1,35 @@
-<!--
-Hi there 👋
+# Hi, I'm Vishal Kapadi
 
+**Senior DevOps / Platform Engineer** · Kubernetes · AWS · Real-time VoIP · Nashik, India
 
-**vishalk17/vishalk17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I run the infrastructure of a production UCaaS / VoIP platform on Kubernetes, and I'm leading its migration from on-prem Kubernetes to private Amazon EKS.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Portfolio](https://vishalk17.github.io/) · [Resume](https://vishalk17.github.io/resume.html) · [LinkedIn](https://www.linkedin.com/in/vishal-kapadi)
 
 ---
 
+### What I work on
 
-<p align="center"><img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/></p>
-<p align="center">
-<h1 align="center">hey there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="40"></h1>
+- **AWS foundation as code:** OpenTofu modules for VPC, EKS, RDS, VPN, IAM and Network Firewall, with hybrid site-to-site VPN and BGP.
+- **Kubernetes platform:** a Helm chart library running Kamailio, FreeSWITCH, RTPEngine, Kafka (Strimzi) and MongoDB on both on-prem and EKS.
+- **Security:** hardened non-root container images, secrets with External Secrets and IRSA, SSO with Casdoor at Envoy Gateway, and incident response down to the root cause.
+- **Observability:** Prometheus, Grafana, Loki and Alloy, with alerts to email, Teams and Google Chat.
+- **CI/CD:** GitHub Actions with Trivy scans, and GitOps with ArgoCD.
 
-<p align="center"><img src="https://media.giphy.com/media/dWesBcTLavkZuG35MI/giphy.gif" width="600" height="300"  /></p>
+### Selected projects
 
-### 🔥 &nbsp;About Me :
+| Project | What it is |
+| --- | --- |
+| [k8s-voip-stack-kamailio-freeswitch-rtpengine](https://github.com/vishalk17/k8s-voip-stack-kamailio-freeswitch-rtpengine) | Kamailio, FreeSWITCH and RTPEngine on Kubernetes |
+| [envoy-Api-gateway-exAuth-OIDC-securityPolicy](https://github.com/vishalk17/envoy-Api-gateway-exAuth-OIDC-securityPolicy) | Gateway API with external auth and an OIDC SecurityPolicy on Envoy Gateway |
+| [mcp-casdoor](https://github.com/vishalk17/mcp-casdoor) | MCP server in Go with OIDC authentication through Casdoor |
+| [observability-stack-kubernetes](https://github.com/vishalk17/observability-stack-kubernetes) | Metrics and logging stack for Kubernetes |
+| [exploits-analysis](https://github.com/vishalk17/exploits-analysis) | Write-up of a real breach: file upload to root via PwnKit (CVE-2021-4034), reproduced and fixed |
 
+### Open source
 
-- 🌱 My name is vishal 
-- 📫 I am just learner/explorer/DevOps Engineer <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> from India.
+- **[Casdoor](https://github.com/casdoor/casdoor)** (IAM / SSO): fixed the official Helm chart's HPA memory metric, which blocked installs with autoscaling enabled. Merged upstream.
 
-- ⚡ In my free time I usually explore things and read tech articles.
-- 😄 Fun fact: I like to eat kurum kurum while working ://
----
+### Toolbox
 
-### 🔥 &nbsp; My Status :
-[![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=vishalk17&theme=dark&background=000000&count_private=true&show_icons=true&include_all_commits=true)](https://git.io/streak-stats)
-
-![vishalk17's GitHub status](https://github-readme-stats.vercel.app/api?username=vishalk17&show_icons=true&theme=dark&count_private=true&show_icons=true&include_all_commits=true)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=vishalk17&layout=compact&theme=vision-friendly-dark)](https://github.com/anuraghazra/github-readme-stats)
-
----
+`AWS` `EKS` `Kubernetes` `Helm` `OpenTofu / Terraform` `Ansible` `GitHub Actions` `ArgoCD` `Docker` `Trivy` `Prometheus` `Grafana` `Loki` `Kafka` `MongoDB` `Kamailio` `FreeSWITCH` `RTPEngine` `Go` `Bash` `Python` `Linux`
