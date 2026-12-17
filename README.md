@@ -123,7 +123,7 @@ I run the infrastructure of a production **UCaaS / VoIP platform** on Kubernetes
 ### 📊 GitHub stats
 
 <p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vishalk17&theme=tokyonight" alt="vishalk17 GitHub profile summary"/>
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vishalk17&theme=tokyonight&name=Vishal%20Kapadi" alt="vishalk17 GitHub profile summary"/>
 </p>
 <p align="center">
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vishalk17&theme=tokyonight" alt="GitHub stats"/>
