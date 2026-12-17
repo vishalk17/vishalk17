@@ -32,65 +32,90 @@ I run the infrastructure of a production **UCaaS / VoIP platform** on Kubernetes
 ### 🧰 Toolbox
 
 <p align="center"><b>☁️ Cloud & IaC</b></p>
-<table align="center"><tr>
+<table align="center">
+<tr>
 <td align="center" width="96"><img src="https://skillicons.dev/icons?i=aws&theme=dark" width="40" height="40" alt="AWS"/><br/><sub><b>AWS</b></sub></td>
 <td align="center" width="96"><img src="https://skillicons.dev/icons?i=terraform&theme=dark" width="40" height="40" alt="Terraform"/><br/><sub><b>Terraform</b></sub></td>
 <td align="center" width="96"><img src="https://cdn.simpleicons.org/opentofu" width="40" height="40" alt="OpenTofu"/><br/><sub><b>OpenTofu</b></sub></td>
 <td align="center" width="96"><img src="https://skillicons.dev/icons?i=ansible&theme=dark" width="40" height="40" alt="Ansible"/><br/><sub><b>Ansible</b></sub></td>
-</tr></table>
+</tr>
+</table>
+<p align="center"><img src="https://img.shields.io/badge/EKS-2563eb?style=flat-square" alt="EKS"/> <img src="https://img.shields.io/badge/VPC-2563eb?style=flat-square" alt="VPC"/> <img src="https://img.shields.io/badge/Site--to--Site_VPN_/_BGP-2563eb?style=flat-square" alt="Site-to-Site VPN / BGP"/> <img src="https://img.shields.io/badge/Client_VPN-2563eb?style=flat-square" alt="Client VPN"/> <img src="https://img.shields.io/badge/RDS-2563eb?style=flat-square" alt="RDS"/> <img src="https://img.shields.io/badge/DocumentDB-2563eb?style=flat-square" alt="DocumentDB"/> <img src="https://img.shields.io/badge/IAM_/_IRSA-2563eb?style=flat-square" alt="IAM / IRSA"/> <img src="https://img.shields.io/badge/Route_53-2563eb?style=flat-square" alt="Route 53"/> <img src="https://img.shields.io/badge/Secrets_Manager-2563eb?style=flat-square" alt="Secrets Manager"/> <img src="https://img.shields.io/badge/SSM-2563eb?style=flat-square" alt="SSM"/> <img src="https://img.shields.io/badge/NLB_/_ALB-2563eb?style=flat-square" alt="NLB / ALB"/> <img src="https://img.shields.io/badge/WAF-2563eb?style=flat-square" alt="WAF"/> <img src="https://img.shields.io/badge/Network_Firewall-2563eb?style=flat-square" alt="Network Firewall"/> <img src="https://img.shields.io/badge/S3-2563eb?style=flat-square" alt="S3"/> <img src="https://img.shields.io/badge/EFS-2563eb?style=flat-square" alt="EFS"/></p>
 
 <p align="center"><b>⎈ Containers & Kubernetes</b></p>
-<table align="center"><tr>
+<table align="center">
+<tr>
 <td align="center" width="96"><img src="https://skillicons.dev/icons?i=kubernetes&theme=dark" width="40" height="40" alt="Kubernetes"/><br/><sub><b>Kubernetes</b></sub></td>
 <td align="center" width="96"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="40" height="40" alt="Docker"/><br/><sub><b>Docker</b></sub></td>
 <td align="center" width="96"><img src="https://cdn.simpleicons.org/helm/0F80C1" width="40" height="40" alt="Helm"/><br/><sub><b>Helm</b></sub></td>
 <td align="center" width="96"><img src="https://cdn.simpleicons.org/envoyproxy/AC6199" width="40" height="40" alt="Envoy Gateway"/><br/><sub><b>Envoy Gateway</b></sub></td>
 <td align="center" width="96"><img src="https://cdn.simpleicons.org/argo/EF7B4D" width="40" height="40" alt="ArgoCD"/><br/><sub><b>ArgoCD</b></sub></td>
-</tr></table>
+</tr>
+<tr>
+<td align="center" width="96"><img src="https://raw.githubusercontent.com/cncf/artwork/main/projects/strimzi/icon/color/strimzi-icon-color.svg" width="40" height="40" alt="Strimzi"/><br/><sub><b>Strimzi</b></sub></td>
+<td align="center" width="96"><img src="https://raw.githubusercontent.com/cncf/artwork/main/projects/cert-manager/icon/color/cert-manager-icon-color.svg" width="40" height="40" alt="cert-manager"/><br/><sub><b>cert-manager</b></sub></td>
+<td align="center" width="96"><img src="https://raw.githubusercontent.com/cncf/artwork/main/projects/external-secrets-operator/icon/color/eso-icon-color.svg" width="40" height="40" alt="External Secrets"/><br/><sub><b>External Secrets</b></sub></td>
+<td align="center" width="96"><img src="https://raw.githubusercontent.com/kubernetes-sigs/external-dns/master/docs/img/external-dns.png" width="40" height="40" alt="ExternalDNS"/><br/><sub><b>ExternalDNS</b></sub></td>
+<td align="center" width="96"><img src="https://raw.githubusercontent.com/cncf/artwork/main/projects/rook/icon/color/rook-icon-color.svg" width="40" height="40" alt="Rook-Ceph"/><br/><sub><b>Rook-Ceph</b></sub></td>
+</tr>
+</table>
+<p align="center"><img src="https://img.shields.io/badge/Gateway_API-2563eb?style=flat-square" alt="Gateway API"/> <img src="https://img.shields.io/badge/Percona_MongoDB_Operator-2563eb?style=flat-square" alt="Percona MongoDB Operator"/> <img src="https://img.shields.io/badge/MicroK8s-2563eb?style=flat-square" alt="MicroK8s"/></p>
 
 <p align="center"><b>🚀 CI/CD & Security</b></p>
-<table align="center"><tr>
+<table align="center">
+<tr>
 <td align="center" width="96"><img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="40" height="40" alt="GitHub Actions"/><br/><sub><b>GitHub Actions</b></sub></td>
 <td align="center" width="96"><img src="https://skillicons.dev/icons?i=jenkins&theme=dark" width="40" height="40" alt="Jenkins"/><br/><sub><b>Jenkins</b></sub></td>
 <td align="center" width="96"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="40" height="40" alt="Git"/><br/><sub><b>Git</b></sub></td>
 <td align="center" width="96"><img src="https://cdn.simpleicons.org/trivy/1904DA" width="40" height="40" alt="Trivy"/><br/><sub><b>Trivy</b></sub></td>
-</tr></table>
+</tr>
+</table>
 
 <p align="center"><b>📈 Observability</b></p>
-<table align="center"><tr>
+<table align="center">
+<tr>
 <td align="center" width="96"><img src="https://skillicons.dev/icons?i=prometheus&theme=dark" width="40" height="40" alt="Prometheus"/><br/><sub><b>Prometheus</b></sub></td>
+<td align="center" width="96"><img src="https://raw.githubusercontent.com/cncf/artwork/main/projects/prometheus/icon/color/prometheus-icon-color.svg" width="40" height="40" alt="Alertmanager"/><br/><sub><b>Alertmanager</b></sub></td>
 <td align="center" width="96"><img src="https://skillicons.dev/icons?i=grafana&theme=dark" width="40" height="40" alt="Grafana"/><br/><sub><b>Grafana</b></sub></td>
-</tr></table>
+<td align="center" width="96"><img src="https://raw.githubusercontent.com/grafana/loki/main/docs/sources/logo.png" width="40" height="40" alt="Loki"/><br/><sub><b>Loki</b></sub></td>
+<td align="center" width="96"><img src="https://raw.githubusercontent.com/grafana/alloy/main/docs/sources/assets/alloy_icon_orange.svg" width="40" height="40" alt="Alloy"/><br/><sub><b>Alloy</b></sub></td>
+</tr>
+</table>
+<p align="center"><img src="https://img.shields.io/badge/Nagios-2563eb?style=flat-square" alt="Nagios"/></p>
 
 <p align="center"><b>🗄️ Data & Messaging</b></p>
-<table align="center"><tr>
+<table align="center">
+<tr>
 <td align="center" width="96"><img src="https://skillicons.dev/icons?i=kafka&theme=dark" width="40" height="40" alt="Kafka"/><br/><sub><b>Kafka</b></sub></td>
 <td align="center" width="96"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="40" height="40" alt="MongoDB"/><br/><sub><b>MongoDB</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/mariadb/C0765A" width="40" height="40" alt="MariaDB Galera"/><br/><sub><b>MariaDB Galera</b></sub></td>
 <td align="center" width="96"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="40" height="40" alt="MySQL"/><br/><sub><b>MySQL</b></sub></td>
-<td align="center" width="96"><img src="https://cdn.simpleicons.org/mariadb/C0765A" width="40" height="40" alt="MariaDB"/><br/><sub><b>MariaDB</b></sub></td>
-</tr></table>
+</tr>
+</table>
 
 <p align="center"><b>💻 Languages & OS</b></p>
-<table align="center"><tr>
+<table align="center">
+<tr>
 <td align="center" width="96"><img src="https://skillicons.dev/icons?i=go&theme=dark" width="40" height="40" alt="Go"/><br/><sub><b>Go</b></sub></td>
 <td align="center" width="96"><img src="https://skillicons.dev/icons?i=bash&theme=dark" width="40" height="40" alt="Bash"/><br/><sub><b>Bash</b></sub></td>
 <td align="center" width="96"><img src="https://skillicons.dev/icons?i=python&theme=dark" width="40" height="40" alt="Python"/><br/><sub><b>Python</b></sub></td>
 <td align="center" width="96"><img src="https://skillicons.dev/icons?i=linux&theme=dark" width="40" height="40" alt="Linux"/><br/><sub><b>Linux</b></sub></td>
 <td align="center" width="96"><img src="https://skillicons.dev/icons?i=nginx&theme=dark" width="40" height="40" alt="Nginx"/><br/><sub><b>Nginx</b></sub></td>
-</tr></table>
+</tr>
+</table>
 
 <p align="center"><b>📞 Real-time / VoIP</b></p>
 <p align="center"><img src="https://img.shields.io/badge/Kamailio-SIP_proxy-2563eb?style=for-the-badge" alt="Kamailio"/> <img src="https://img.shields.io/badge/FreeSWITCH-media_server-6d4aff?style=for-the-badge" alt="FreeSWITCH"/> <img src="https://img.shields.io/badge/RTPEngine-RTP_relay-2563eb?style=for-the-badge" alt="RTPEngine"/></p>
+<p align="center"><img src="https://img.shields.io/badge/SIP_/_RTP_troubleshooting-6d4aff?style=flat-square" alt="SIP / RTP troubleshooting"/> <img src="https://img.shields.io/badge/VoIPmonitor-6d4aff?style=flat-square" alt="VoIPmonitor"/> <img src="https://img.shields.io/badge/sngrep-6d4aff?style=flat-square" alt="sngrep"/> <img src="https://img.shields.io/badge/SIPp-6d4aff?style=flat-square" alt="SIPp"/></p>
 
-### 📌 Selected projects
+### 📌 Projects & work
 
-| | Project | What it is |
-| :---: | --- | --- |
-| 📞 | **[k8s-voip-stack](https://github.com/vishalk17/k8s-voip-stack-kamailio-freeswitch-rtpengine)** | Kamailio, FreeSWITCH and RTPEngine on Kubernetes: the baseline for running a production SIP and media stack on K8s |
-| 🛡️ | **[envoy-api-gateway-oidc](https://github.com/vishalk17/envoy-Api-gateway-exAuth-OIDC-securityPolicy)** | Gateway API with external auth and an OIDC SecurityPolicy on Envoy Gateway |
-| 🔑 | **[mcp-casdoor](https://github.com/vishalk17/mcp-casdoor)** | MCP server in Go with OIDC authentication through Casdoor |
-| 📈 | **[observability-stack-kubernetes](https://github.com/vishalk17/observability-stack-kubernetes)** | Metrics and logging stack for Kubernetes |
-| 🕵️ | **[exploits-analysis](https://github.com/vishalk17/exploits-analysis)** | A real breach, file upload to root via PwnKit (CVE-2021-4034): traced, reproduced and fixed |
+<p align="center">
+  Production work, case studies, proofs of concept and personal projects are all on my portfolio.
+  <br/><br/>
+  <a href="https://vishalk17.github.io/#work"><img src="https://img.shields.io/badge/See_my_work-vishalk17.github.io-2563eb?style=for-the-badge&logo=githubpages&logoColor=white" alt="See my work on the portfolio"/></a>
+  <a href="https://vishalk17.github.io/resume.html"><img src="https://img.shields.io/badge/Resume-View-6d4aff?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume"/></a>
+</p>
 
 ### 🌍 Open source
 
