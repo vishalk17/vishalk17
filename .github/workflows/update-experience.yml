@@ -1,6 +1,6 @@
 # Keeps the "years of experience" badge in README.md current.
 # - Runs on the 1st of every month (and on demand from the Actions tab).
-# - Commits only when the number actually changes (every 6 months).
+# - Commits only when the number actually changes.
 name: update-experience
 
 on:

@@ -1,7 +1,7 @@
 """Update the years-of-experience badge in README.md.
 
 - Counts full months since the start date (Jun 2023).
-- Rounds DOWN to the nearest half year: 3y6m-3y11m -> "3.5+", 4y0m-4y5m -> "4+".
+- One decimal, rounded DOWN so it never overstates: 42 months -> "3.5+", 44 -> "3.6+", 48 -> "4.0+".
 - Rewrites only the <img> between the EXP:START / EXP:END markers.
 """
 import datetime
@@ -14,10 +14,8 @@ README = "README.md"
 
 def label(today: datetime.date) -> str:
     months = (today.year - START.year) * 12 + (today.month - START.month)
-    half_years = months // 6
-    years = half_years / 2
-    text = f"{years:g}+"  # 3.5 -> "3.5+", 4.0 -> "4+"
-    return text
+    tenths = months * 10 // 12  # floor of years to one decimal
+    return f"{tenths // 10}.{tenths % 10}+"
 
 
 def main() -> int:
