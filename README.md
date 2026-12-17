@@ -26,7 +26,7 @@ I run the infrastructure of a production **UCaaS / VoIP platform** on Kubernetes
 - ☁️ **AWS foundation as code:** OpenTofu modules for VPC, EKS, RDS, VPN, IAM and Network Firewall, plus hybrid site-to-site VPN with BGP.
 - ⎈ **Kubernetes platform:** a Helm chart library running Kamailio, FreeSWITCH, RTPEngine, Kafka (Strimzi) and MongoDB on both on-prem and EKS.
 - 🔐 **Security:** hardened non-root images, External Secrets with IRSA, SSO at Envoy Gateway, and breach investigations reproduced end to end.
-- 📈 **Observability:** Prometheus, Grafana, Loki and Alloy, with custom alerts to email, Teams and Google Chat.
+- 📈 **Observability:** Prometheus, Grafana, Loki and Grafana Alloy, with custom alerts to email, Teams and Google Chat.
 - 🚀 **CI/CD:** GitHub Actions with Trivy scans, and GitOps with ArgoCD.
 
 ### 🧰 Toolbox
@@ -78,7 +78,7 @@ I run the infrastructure of a production **UCaaS / VoIP platform** on Kubernetes
 <td align="center" width="96"><img src="https://raw.githubusercontent.com/cncf/artwork/main/projects/prometheus/icon/color/prometheus-icon-color.svg" width="40" height="40" alt="Alertmanager"/><br/><sub><b>Alertmanager</b></sub></td>
 <td align="center" width="96"><img src="https://skillicons.dev/icons?i=grafana&theme=dark" width="40" height="40" alt="Grafana"/><br/><sub><b>Grafana</b></sub></td>
 <td align="center" width="96"><img src="https://raw.githubusercontent.com/grafana/loki/main/docs/sources/logo.png" width="40" height="40" alt="Loki"/><br/><sub><b>Loki</b></sub></td>
-<td align="center" width="96"><img src="https://raw.githubusercontent.com/grafana/alloy/main/docs/sources/assets/alloy_icon_orange.svg" width="40" height="40" alt="Alloy"/><br/><sub><b>Alloy</b></sub></td>
+<td align="center" width="96"><img src="https://raw.githubusercontent.com/grafana/alloy/main/docs/sources/assets/alloy_icon_orange.svg" width="40" height="40" alt="Grafana Alloy"/><br/><sub><b>Grafana Alloy</b></sub></td>
 </tr>
 </table>
 <p align="center"><img src="https://img.shields.io/badge/Nagios-2563eb?style=flat-square" alt="Nagios"/></p>
