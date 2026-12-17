@@ -31,23 +31,56 @@ I run the infrastructure of a production **UCaaS / VoIP platform** on Kubernetes
 
 ### 🧰 Toolbox
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,kubernetes,docker,terraform,ansible,githubactions,git,linux&theme=dark" alt="AWS, Kubernetes, Docker, Terraform, Ansible, GitHub Actions, Git, Linux"/>
-  <br/>
-  <img src="https://skillicons.dev/icons?i=prometheus,grafana,kafka,mongodb,mysql,nginx,go,bash,python&theme=dark" alt="Prometheus, Grafana, Kafka, MongoDB, MySQL, Nginx, Go, Bash, Python"/>
-</p>
+<p align="center"><b>☁️ Cloud & IaC</b></p>
+<table align="center"><tr>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=aws&theme=dark" width="40" height="40" alt="AWS"/><br/><sub><b>AWS</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=terraform&theme=dark" width="40" height="40" alt="Terraform"/><br/><sub><b>Terraform</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/opentofu" width="40" height="40" alt="OpenTofu"/><br/><sub><b>OpenTofu</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=ansible&theme=dark" width="40" height="40" alt="Ansible"/><br/><sub><b>Ansible</b></sub></td>
+</tr></table>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white" alt="Helm"/>
-  <img src="https://img.shields.io/badge/OpenTofu-FFDA18?style=flat-square&logo=opentofu&logoColor=black" alt="OpenTofu"/>
-  <img src="https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat-square&logo=argo&logoColor=white" alt="ArgoCD"/>
-  <img src="https://img.shields.io/badge/Envoy_Gateway-AC6199?style=flat-square&logo=envoyproxy&logoColor=white" alt="Envoy Gateway"/>
-  <img src="https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=aqua&logoColor=white" alt="Trivy"/>
-  <img src="https://img.shields.io/badge/Loki-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Loki"/>
-  <img src="https://img.shields.io/badge/Kamailio-2563eb?style=flat-square" alt="Kamailio"/>
-  <img src="https://img.shields.io/badge/FreeSWITCH-2563eb?style=flat-square" alt="FreeSWITCH"/>
-  <img src="https://img.shields.io/badge/RTPEngine-2563eb?style=flat-square" alt="RTPEngine"/>
-</p>
+<p align="center"><b>⎈ Containers & Kubernetes</b></p>
+<table align="center"><tr>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=kubernetes&theme=dark" width="40" height="40" alt="Kubernetes"/><br/><sub><b>Kubernetes</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="40" height="40" alt="Docker"/><br/><sub><b>Docker</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/helm/0F80C1" width="40" height="40" alt="Helm"/><br/><sub><b>Helm</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/envoyproxy/AC6199" width="40" height="40" alt="Envoy Gateway"/><br/><sub><b>Envoy Gateway</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/argo/EF7B4D" width="40" height="40" alt="ArgoCD"/><br/><sub><b>ArgoCD</b></sub></td>
+</tr></table>
+
+<p align="center"><b>🚀 CI/CD & Security</b></p>
+<table align="center"><tr>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="40" height="40" alt="GitHub Actions"/><br/><sub><b>GitHub Actions</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=jenkins&theme=dark" width="40" height="40" alt="Jenkins"/><br/><sub><b>Jenkins</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="40" height="40" alt="Git"/><br/><sub><b>Git</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/trivy/1904DA" width="40" height="40" alt="Trivy"/><br/><sub><b>Trivy</b></sub></td>
+</tr></table>
+
+<p align="center"><b>📈 Observability</b></p>
+<table align="center"><tr>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=prometheus&theme=dark" width="40" height="40" alt="Prometheus"/><br/><sub><b>Prometheus</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=grafana&theme=dark" width="40" height="40" alt="Grafana"/><br/><sub><b>Grafana</b></sub></td>
+</tr></table>
+
+<p align="center"><b>🗄️ Data & Messaging</b></p>
+<table align="center"><tr>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=kafka&theme=dark" width="40" height="40" alt="Kafka"/><br/><sub><b>Kafka</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="40" height="40" alt="MongoDB"/><br/><sub><b>MongoDB</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="40" height="40" alt="MySQL"/><br/><sub><b>MySQL</b></sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/mariadb/C0765A" width="40" height="40" alt="MariaDB"/><br/><sub><b>MariaDB</b></sub></td>
+</tr></table>
+
+<p align="center"><b>💻 Languages & OS</b></p>
+<table align="center"><tr>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=go&theme=dark" width="40" height="40" alt="Go"/><br/><sub><b>Go</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=bash&theme=dark" width="40" height="40" alt="Bash"/><br/><sub><b>Bash</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=python&theme=dark" width="40" height="40" alt="Python"/><br/><sub><b>Python</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=linux&theme=dark" width="40" height="40" alt="Linux"/><br/><sub><b>Linux</b></sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=nginx&theme=dark" width="40" height="40" alt="Nginx"/><br/><sub><b>Nginx</b></sub></td>
+</tr></table>
+
+<p align="center"><b>📞 Real-time / VoIP</b></p>
+<p align="center"><img src="https://img.shields.io/badge/Kamailio-SIP_proxy-2563eb?style=for-the-badge" alt="Kamailio"/> <img src="https://img.shields.io/badge/FreeSWITCH-media_server-6d4aff?style=for-the-badge" alt="FreeSWITCH"/> <img src="https://img.shields.io/badge/RTPEngine-RTP_relay-2563eb?style=for-the-badge" alt="RTPEngine"/></p>
 
 ### 📌 Selected projects
 
