@@ -26,7 +26,7 @@
 I run the infrastructure of a production **UCaaS / VoIP platform** on Kubernetes, and I'm leading its migration from on-prem Kubernetes to **private Amazon EKS**. Based in Nashik, India.
 
 - ☁️ **AWS foundation as code:** OpenTofu modules for VPC, EKS, RDS, VPN, IAM and Network Firewall, plus hybrid site-to-site VPN with BGP.
-- ⎈ **Kubernetes platform:** a Helm chart library running Kamailio, FreeSWITCH, RTPEngine, Kafka (Strimzi) and MongoDB on both on-prem and EKS.
+- ⎈ **Kubernetes platform:** a Helm chart library (~38 charts) running Kamailio, FreeSWITCH, RTPEngine, Kafka (Strimzi), MongoDB and many more applications on both on-prem and EKS.
 - 🔐 **Security:** hardened non-root images, External Secrets with IRSA, SSO at Envoy Gateway, and breach investigations reproduced end to end.
 - 📈 **Observability:** Prometheus, Grafana, Loki and Grafana Alloy, with custom alerts to email, Teams and Google Chat.
 - 🚀 **CI/CD:** GitHub Actions with Trivy scans, and GitOps with ArgoCD.
