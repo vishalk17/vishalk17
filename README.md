@@ -123,8 +123,11 @@ I run the infrastructure of a production **UCaaS / VoIP platform** on Kubernetes
 ### 📊 GitHub stats
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=vishalk17&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&hide_rank=true&card_width=420&custom_title=vishalk17%20%C2%B7%20GitHub%20Stats" alt="GitHub stats"/>
-  <img width="49%" src="https://streak-stats.demolab.com?user=vishalk17&theme=tokyonight&hide_border=true&card_width=420" alt="GitHub streak"/>
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vishalk17&theme=tokyonight" alt="vishalk17 GitHub profile summary"/>
+</p>
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vishalk17&theme=tokyonight" alt="GitHub stats"/>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=vishalk17&theme=tokyonight&utcOffset=5.5" alt="Commits by time of day (IST)"/>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6d4aff,100:2563eb&height=110&section=footer" width="100%" alt=""/>
