@@ -11,9 +11,6 @@
 </p>
 
 <p align="center">
-  <!-- EXP:START (auto-updated monthly by .github/workflows/update-experience.yml) -->
-  <img src="https://img.shields.io/badge/3.5%2B_yrs-production_platform-0b0f17?style=flat-square&labelColor=2563eb" alt="3.5+ years"/>
-  <!-- EXP:END -->
   <img src="https://img.shields.io/badge/~38-Helm_charts-0b0f17?style=flat-square&labelColor=2563eb" alt="~38 Helm charts"/>
   <img src="https://img.shields.io/badge/22-OpenTofu_modules-0b0f17?style=flat-square&labelColor=6d4aff" alt="22 OpenTofu modules"/>
   <img src="https://img.shields.io/badge/1%2C238_%E2%86%92_0-HIGH%2FCRITICAL_CVEs-0b0f17?style=flat-square&labelColor=6d4aff" alt="1,238 to 0 HIGH/CRITICAL CVEs"/>
