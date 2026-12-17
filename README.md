@@ -126,8 +126,8 @@ I run the infrastructure of a production **UCaaS / VoIP platform** on Kubernetes
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=vishalk17&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishalk17&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=vishalk17&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&card_width=420&custom_title=vishalk17%20%C2%B7%20GitHub%20Stats" alt="GitHub stats"/>
+  <img width="49%" src="https://streak-stats.demolab.com?user=vishalk17&theme=tokyonight&hide_border=true&card_width=420" alt="GitHub streak"/>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6d4aff,100:2563eb&height=110&section=footer" width="100%" alt=""/>
