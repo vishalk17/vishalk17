@@ -123,11 +123,4 @@ I run the infrastructure of a production **UCaaS / VoIP platform** on Kubernetes
 
 - **[Casdoor](https://github.com/casdoor/casdoor)** (IAM / SSO, 15k⭐): fixed the official Helm chart's HPA memory metric, which blocked installs with autoscaling enabled. Merged upstream.
 
-### 📊 GitHub stats
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=vishalk17&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&hide_rank=true&card_width=420&custom_title=vishalk17%20%C2%B7%20GitHub%20Stats" alt="GitHub stats"/>
-  <img width="49%" src="https://streak-stats.demolab.com?user=vishalk17&theme=tokyonight&hide_border=true&card_width=420" alt="GitHub streak"/>
-</p>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6d4aff,100:2563eb&height=110&section=footer" width="100%" alt=""/>
